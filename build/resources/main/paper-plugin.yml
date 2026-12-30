@@ -1,0 +1,13 @@
+name: FracturedCore
+version: '1.0.0'
+main: net.fracturedsmp.core.FracturedCore
+api-version: '1.21'
+description: Scripted Events Core for the Fractured SMP
+author: FracturedSMP
+load: POSTWORLD
+dependencies:
+  server:
+    voicechat:
+      load: BEFORE
+      required: true
+      join-classpath: true
